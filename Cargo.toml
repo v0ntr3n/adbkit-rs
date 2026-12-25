@@ -28,7 +28,7 @@ log = "0.4"
 env_logger = "0.11"
 base64 = "0.22"
 rsa = "0.9"
-md-5 = "0.10"
+md-5 = "0.11"
 clap = { version = "4", features = ["derive"] }
 bytes = "1"
 
